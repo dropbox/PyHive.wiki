@@ -11,6 +11,9 @@ Local testing
 =============
 Start with http://releases.ubuntu.com/12.04/
 ```
+echo Etc/UTC | sudo tee /etc/timezone
+sudo dpkg-reconfigure --frontend noninteractive tzdata
+sudo reboot
 sudo add-apt-repository ppa:webupd8team/java
 sudo apt-get update
 sudo apt-get install -y git oracle-java8-installer python-virtualenv python-dev g++ libsasl2-dev openssh-server
