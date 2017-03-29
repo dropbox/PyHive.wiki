@@ -19,7 +19,7 @@ sudo apt-get update
 sudo apt-get install -y git oracle-java8-installer python-virtualenv python-dev g++ libsasl2-dev openssh-server
 git clone https://github.com/dropbox/PyHive.git
 cd PyHive
-sudo CDH=cdh5 PRESTO=0.147 scripts/travis-install.sh
+CDH=cdh5 PRESTO=0.147 scripts/travis-install.sh
 
 virtualenv --no-site-packages ~/env
 source ~/env/bin/activate
