@@ -28,3 +28,5 @@ pip install -e .
 pip install -r dev_requirements.txt
 py.test -v
 ```
+
+If rebooting: Rerun travis-install.sh and `sudo chmod -R 777 /tmp/hive`
