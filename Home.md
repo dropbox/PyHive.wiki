@@ -1,4 +1,6 @@
-Dev notes
+This is dump of development notes.
+
+Releasing
 =========
 Remove `dev` from `setup.cfg`'s `tag_build`
 ```bash
