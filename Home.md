@@ -11,7 +11,7 @@ twine upload PyHive*
 
 Local testing
 =============
-Start with http://releases.ubuntu.com/12.04/
+Start with http://releases.ubuntu.com/14.04/
 ```bash
 echo Etc/UTC | sudo tee /etc/timezone
 sudo dpkg-reconfigure --frontend noninteractive tzdata
@@ -24,7 +24,7 @@ source ~/env/bin/activate
 
 git clone https://github.com/dropbox/PyHive.git
 cd PyHive
-CDH=cdh5 CDH_VERSION=5 PRESTO=LATEST SQLALCHEMY=sqlalchemy scripts/travis-install.sh
+CDH=cdh5 CDH_VERSION=5 PRESTO=RELEASE SQLALCHEMY=sqlalchemy scripts/travis-install.sh
 
 py.test -v
 ```
