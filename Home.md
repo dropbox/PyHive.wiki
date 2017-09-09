@@ -29,8 +29,6 @@ CDH=cdh5 CDH_VERSION=5 PRESTO=RELEASE SQLALCHEMY=sqlalchemy scripts/travis-insta
 py.test -v
 ```
 
-Rerun travis-install.sh after reboots.
-
 Authentication
 ==============
 https://cwiki.apache.org/confluence/display/Hive/Setting+Up+HiveServer2#SettingUpHiveServer2-Authentication/SecurityConfiguration
